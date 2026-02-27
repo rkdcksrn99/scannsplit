@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "ReceiptScanList",
+    "slug": "receipt-scan-list",
+    "version": "1.0.0",
+    "scheme": "receipt-scan-list",
+    "platforms": ["ios", "android"],
+    "plugins": [
+      "expo-router",
+      ["expo-camera", { "cameraPermission": "Allow ReceiptScanList to access your camera to scan receipts." }]
+    ]
+  }
+}
