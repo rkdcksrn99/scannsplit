@@ -115,16 +115,16 @@ app.get("/s/:id", (req, res) => {
 app.get("/open", (_req, res) => {
   res.send(`<!DOCTYPE html>
 <html><head><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Open ReceiptScanList</title>
+<title>Open ScannSplit</title>
 <style>body{font-family:-apple-system,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;margin:0;background:#f5f5f5}
 a{display:block;padding:20px 40px;background:#6366F1;color:#fff;text-decoration:none;border-radius:12px;font-size:20px;font-weight:600;margin:20px}
 p{color:#666;font-size:14px;max-width:300px;text-align:center}</style></head>
-<body><h1>ReceiptScanList</h1>
+<body><h1>ScannSplit</h1>
 <a href="exp://100.71.194.12:8084">Open in Expo Go</a>
 <p>Tap the button above to launch the app.</p></body></html>`);
 });
 
 app.listen(PORT, "0.0.0.0", () => {
-  console.log(`\n  ReceiptScanList server on http://0.0.0.0:${PORT}`);
+  console.log(`\n  ScannSplit server on http://0.0.0.0:${PORT}`);
   console.log(`  Vision API key: ${process.env.GOOGLE_VISION_API_KEY ? "set" : "MISSING"}\n`);
 });

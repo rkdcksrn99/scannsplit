@@ -1,4 +1,4 @@
-# Receipt Scanner
+# ScannSplit
 
 **Scan, split, and settle — in seconds.**
 
@@ -40,8 +40,8 @@ A mobile app that scans receipt photos with OCR, detects line items, and lets yo
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/<your-username>/receipt-scan-list.git
-cd receipt-scan-list
+git clone https://github.com/<your-username>/scannsplit.git
+cd scannsplit
 ```
 
 ### 2. Set up the server
@@ -117,7 +117,7 @@ Scan the QR code with Expo Go to open the app on your phone.
 ## Project Structure
 
 ```
-receipt-scan-list/
+scannsplit/
 ├── app/                    # Expo Router screens
 │   ├── _layout.tsx         #   Root stack navigator
 │   ├── index.tsx           #   Home — scan or pick a receipt

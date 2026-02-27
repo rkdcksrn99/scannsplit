@@ -1,13 +1,13 @@
 {
   "expo": {
-    "name": "ReceiptScanList",
-    "slug": "receipt-scan-list",
+    "name": "ScannSplit",
+    "slug": "scannsplit",
     "version": "1.0.0",
-    "scheme": "receipt-scan-list",
+    "scheme": "scannsplit",
     "platforms": ["ios", "android"],
     "plugins": [
       "expo-router",
-      ["expo-camera", { "cameraPermission": "Allow ReceiptScanList to access your camera to scan receipts." }]
+      ["expo-camera", { "cameraPermission": "Allow ScannSplit to access your camera to scan receipts." }]
     ]
   }
 }
